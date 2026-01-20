@@ -1,0 +1,59 @@
+# Club Contacts
+
+## Faculty Advisor
+- Name: [Advisor Name]
+- Email: advisor@university.edu
+- Office: [Building] Room [Number]
+- Office Hours: [Days] [Times]
+- Best for: Budget approvals, official university matters, room booking signatures
+
+## President
+- Name: [President Name]
+- Email: president@university.edu
+- Discord: @president
+- Best for: General club direction, partnerships, major decisions
+
+## Vice President
+- Name: [VP Name]
+- Email: vp@university.edu
+- Discord: @vp
+- Best for: Event planning, meeting coordination, president backup
+
+## Treasurer
+- Name: [Treasurer Name]
+- Email: treasurer@university.edu
+- Discord: @treasurer
+- Best for: Reimbursements, budget questions, funding requests
+- Note: Submit receipts within 2 weeks of purchase
+
+## Secretary
+- Name: [Secretary Name]
+- Email: secretary@university.edu
+- Discord: @secretary
+- Best for: Meeting minutes, member roster, official communications
+
+## Technical Lead
+- Name: [Tech Lead Name]
+- Email: techLead@university.edu
+- Discord: @techlead
+- Best for: Workshop content, technical projects, website issues
+
+## Marketing/Social Media
+- Name: [Marketing Lead Name]
+- Email: marketing@university.edu
+- Discord: @marketing
+- Best for: Social media posts, flyers, promotional materials
+
+---
+
+## University Contacts
+
+### Student Activities Office
+- Location: Student Union Room 200
+- Email: activities@university.edu
+- Phone: (555) 123-4567
+- For: Event registration, table reservations, budget allocation
+
+### IT Services
+- Help Desk: it-help@university.edu
+- For: Club email issues, shared drive access, website hosting

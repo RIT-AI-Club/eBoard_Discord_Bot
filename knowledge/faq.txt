@@ -1,0 +1,58 @@
+# Frequently Asked Questions
+
+## General Club Questions
+
+### Q: When are club meetings?
+A: General body meetings are held every [Day] at [Time] in [Location]. Check Discord #announcements for the latest schedule.
+
+### Q: How do I become a member?
+A: Anyone can attend our events! To become an official member, join our Discord server and fill out the membership form at the start of each semester.
+
+### Q: Is there a membership fee?
+A: No, membership is free! We're funded through student government and sponsors.
+
+## E-Board Specific
+
+### Q: How often does e-board meet?
+A: E-board meets weekly on [Day] at [Time]. Meetings are mandatory unless you notify in advance.
+
+### Q: How do I access the e-board Google Drive?
+A: The e-board drive is at https://drive.google.com/drive/folders/EBOARD_DRIVE_ID. If you don't have access, ask the President or Secretary to add you.
+
+### Q: Where are meeting minutes stored?
+A: Meeting minutes are in the E-Board Drive under "Meeting Minutes" folder. The Secretary updates these after each meeting.
+
+### Q: How do I get reimbursed for club expenses?
+A: Fill out the reimbursement form at https://docs.google.com/forms/d/REIMBURSEMENT_ID within 2 weeks of purchase. Include a photo of your receipt.
+
+### Q: What's the club budget this semester?
+A: Check the budget tracker: https://docs.google.com/spreadsheets/d/BUDGET_TRACKER_ID. Contact the Treasurer for specific questions.
+
+### Q: How do I book a room for an event?
+A: Use the university booking system: https://university.edu/room-booking. Book at least 2 weeks in advance. For larger rooms (50+ capacity), contact Student Activities.
+
+### Q: How do I send an email to all club members?
+A: Log into groups.google.com with the club account and send to aiclub-members@googlegroups.com. See procedures.txt for detailed steps.
+
+### Q: Where's the poster template?
+A: Use the Canva template: https://www.canva.com/design/YOUR_TEMPLATE_ID
+
+### Q: Where's the slide template?
+A: Use the Google Slides template: https://docs.google.com/presentation/d/SLIDE_TEMPLATE_ID
+
+### Q: How do I get admin access to the club Instagram?
+A: Ask the Marketing Lead. They'll add you as a collaborator through Instagram settings.
+
+### Q: What do I do if there's an emergency at an event?
+A: 1) Call campus security: (555) 911-0000, 2) Contact the Faculty Advisor, 3) Document what happened, 4) Report to Student Activities within 24 hours.
+
+## Technical Questions
+
+### Q: Where's the club GitHub?
+A: https://github.com/universityaiclub
+
+### Q: How do I update the club website?
+A: The website repo is on GitHub. Contact the Technical Lead for deployment access.
+
+### Q: Where are past workshop materials?
+A: In the E-Board Drive under "Workshops" folder, organized by date.

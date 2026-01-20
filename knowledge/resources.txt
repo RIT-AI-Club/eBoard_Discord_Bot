@@ -1,0 +1,75 @@
+# Resources & Links
+
+## Design Assets
+
+### Logos & Branding
+- Club Logo (PNG): https://drive.google.com/file/d/LOGO_FILE_ID
+- Club Logo (SVG): https://drive.google.com/file/d/LOGO_SVG_ID
+- Brand Colors: Primary #4A90D9, Secondary #2C3E50, Accent #E74C3C
+- Brand Guidelines: https://drive.google.com/file/d/BRAND_GUIDE_ID
+
+### Templates
+- Event Poster Template (Canva): https://www.canva.com/design/YOUR_TEMPLATE_ID
+- Slide Deck Template (Google Slides): https://docs.google.com/presentation/d/SLIDE_TEMPLATE_ID
+- Meeting Agenda Template: https://docs.google.com/document/d/AGENDA_TEMPLATE_ID
+- Budget Request Form: https://docs.google.com/forms/d/BUDGET_FORM_ID
+
+## Communication
+
+### Email
+- Club Email: aiclub@university.edu
+- Mailing List Admin: https://groups.google.com/g/aiclub-members
+- To send to all members: Compose email to aiclub-members@googlegroups.com
+
+### Social Media
+- Instagram: https://instagram.com/universityaiclub
+- LinkedIn: https://linkedin.com/company/university-ai-club
+- Twitter/X: https://twitter.com/uniaiclub
+- Social Media Content Calendar: https://docs.google.com/spreadsheets/d/CALENDAR_ID
+
+### Discord
+- Server Invite Link: https://discord.gg/YOUR_INVITE
+- Admin Panel: Server Settings > Roles
+
+## Shared Drives
+
+### Main Club Drive
+- Link: https://drive.google.com/drive/folders/MAIN_DRIVE_ID
+- Contains: Meeting minutes, event photos, official documents
+
+### E-Board Only Drive
+- Link: https://drive.google.com/drive/folders/EBOARD_DRIVE_ID
+- Contains: Budget documents, planning docs, sensitive materials
+
+## Event Planning
+
+### Room Booking
+- Online Booking System: https://university.edu/room-booking
+- For rooms over 50 people: Contact Student Activities directly
+- Booking requires 2 weeks advance notice
+
+### Catering
+- University Catering Portal: https://university.edu/catering
+- Approved Off-Campus Vendors: https://docs.google.com/document/d/VENDORS_ID
+- Note: Orders over $200 need advisor approval
+
+### A/V Equipment
+- Equipment Request Form: https://university.edu/av-request
+- Available: Projectors, microphones, speakers, webcams
+- Must book 1 week in advance
+
+## Finance
+
+### Reimbursement Process
+1. Keep original receipt
+2. Fill out form: https://docs.google.com/forms/d/REIMBURSEMENT_ID
+3. Submit to Treasurer within 2 weeks
+4. Expect reimbursement in 2-3 weeks
+
+### Club Budget Tracker
+- Link: https://docs.google.com/spreadsheets/d/BUDGET_TRACKER_ID
+
+### Funding Sources
+- Student Government Funding: Apply each semester at https://sg.university.edu/funding
+- Department Sponsorship: Contact CS department office
+- Corporate Sponsors: See partnerships folder in E-Board drive

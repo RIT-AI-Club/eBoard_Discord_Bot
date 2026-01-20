@@ -1,0 +1,97 @@
+# Club Procedures
+
+## Sending Emails to All Members
+
+### Via Google Groups
+1. Go to https://groups.google.com
+2. Sign in with the club Google account (aiclub@university.edu)
+3. Select "AI Club Members" group
+4. Click "New conversation"
+5. Compose your email
+6. Click Send
+
+### Best Practices
+- Send important announcements 1 week before events
+- Include: Date, Time, Location, RSVP link
+- Keep subject lines clear: "[AI Club] Event Name - Date"
+
+## Planning an Event
+
+### 2+ Weeks Before
+1. Decide on date, time, topic
+2. Book room via https://university.edu/room-booking
+3. Create event poster using Canva template
+4. Submit event to university calendar
+
+### 1 Week Before
+1. Send email announcement to members
+2. Post on social media (Instagram, Discord)
+3. Order catering if needed
+4. Confirm speaker/presenter
+
+### Day Of
+1. Arrive 30 min early to set up
+2. Test A/V equipment
+3. Have sign-in sheet ready (QR code to Google Form)
+4. Take photos for social media
+
+### After Event
+1. Send thank-you email with slides/resources
+2. Post photos on social media
+3. Update attendance records
+4. Debrief with e-board
+
+## Running a Workshop
+
+### Preparation
+1. Create slide deck using club template
+2. Prepare hands-on materials/code
+3. Test all demos beforehand
+4. Share materials link in advance
+
+### During Workshop
+1. Start with club intro (2 min)
+2. Explain learning objectives
+3. Mix lecture with hands-on time
+4. Leave time for Q&A
+
+### Materials Location
+- Past workshop slides: E-Board Drive > Workshops
+- Code repositories: https://github.com/universityaiclub
+
+## Handling Reimbursements
+
+1. Make purchase with personal funds
+2. Keep itemized receipt (photo is fine)
+3. Submit form within 2 weeks: https://docs.google.com/forms/d/REIMBURSEMENT_ID
+4. Treasurer processes within 1 week
+5. Check issued or Venmo sent
+
+### What's Reimbursable
+- Event supplies (food, materials)
+- Workshop prizes
+- Marketing materials (printing)
+- Software subscriptions (with approval)
+
+### What's NOT Reimbursable
+- Alcohol
+- Personal items
+- Purchases over $100 without prior approval
+
+## Adding New E-Board Members
+
+### Discord Permissions
+1. Go to Server Settings > Roles
+2. Add "E-Board" role to new member
+3. They'll gain access to #eboard-chat and #eboard-planning
+
+### Google Drive Access
+1. Open E-Board Drive folder
+2. Click Share
+3. Add their university email
+4. Set permission to "Editor"
+
+### Other Access
+- Add to e-board group chat
+- Add to Google Calendar for meetings
+- Share this bot's knowledge files for updates!
